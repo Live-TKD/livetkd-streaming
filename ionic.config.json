@@ -1,0 +1,7 @@
+{
+  "name": "livetkd-stream",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
