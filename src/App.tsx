@@ -2,7 +2,8 @@ import { Redirect, Route } from 'react-router-dom';
 import { IonApp, IonRouterOutlet, setupIonicReact } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
 import Home from './pages/Home';
-
+import Viewer from './pages/Viewer';
+import Publisher from './pages/Publisher';
 /* Core CSS required for Ionic components to work properly */
 import '@ionic/react/css/core.css';
 
@@ -44,6 +45,12 @@ const App: React.FC = () => (
         </Route>
         <Route exact path="/">
           <Redirect to="/home" />
+        </Route>
+        <Route exact path="/viewer">
+          <Viewer />
+        </Route>
+        <Route exact path="/publisher">
+          <Publisher />
         </Route>
       </IonRouterOutlet>
     </IonReactRouter>
